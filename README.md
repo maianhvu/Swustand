@@ -15,7 +15,7 @@ Swustand is a Swift package. Add it to your `Package.swift`:
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/<you>/Swustand.git", from: "0.1.0"),
+    .package(url: "https://github.com/maianhvu/Swustand.git", from: "0.1.0"),
 ],
 targets: [
     .target(name: "MyApp", dependencies: ["Swustand"]),
